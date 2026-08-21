@@ -1,8 +1,4 @@
 # UK-House-Price-Paid-data-Analysis
-# UK House Price Paid Analysis – Excel Dashboard
-
-## Project Overview
-
 An interactive Excel dashboard analysing UK residential property transactions using HM Land Registry Price Paid Data.
 
 The dashboard provides insights into property prices, transaction volumes, property types, new-build activity, tenure patterns and regional price differences. The analysis is designed from the perspective of **banks and mortgage lenders** to support property-market and lending decisions.
