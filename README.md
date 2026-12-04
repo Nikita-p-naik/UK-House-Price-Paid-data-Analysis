@@ -2,8 +2,6 @@
 
 An interactive **Excel** dashboard analysing HM Land Registry Price Paid data: 79,949 residential property transactions worth £33.7B. It uses PivotTables, pivot charts and slicers, with median prices calculated by array formulas.
 
-![Dashboard](dashboard_screenshot.png)
-
 ## Business questions
 
 1. What does a typical UK property transaction cost, and how does the median differ from the mean?
