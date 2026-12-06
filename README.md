@@ -1,6 +1,8 @@
 # UK House Price Paid Dashboard (Excel)
 
 An interactive **Excel** dashboard analysing HM Land Registry Price Paid data: 79,949 residential property transactions worth £33.7B. It uses PivotTables, pivot charts and slicers, with median prices calculated by array formulas.
+<img width="1000" height="492" alt="proj_4" src="https://github.com/user-attachments/assets/cf7ceb74-2e9f-4f3e-9c0d-fec647502499" />
+
 
 ## Business questions
 
